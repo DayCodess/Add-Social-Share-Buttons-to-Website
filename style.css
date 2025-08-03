@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f7fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.share-section {
+  text-align: center;
+}
+.share-section h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.social-buttons a {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ddd;
+  color: white;
+  font-size: 18px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.social-buttons a.facebook   { background: #3b5998; }
+.social-buttons a.twitter    { background: #1da1f2; }
+.social-buttons a.linkedin   { background: #0077b5; }
+.social-buttons a.whatsapp   { background: #25d366; }
+.social-buttons a.email      { background: #ea4335; }
+.social-buttons a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
